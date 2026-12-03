@@ -1,4 +1,7 @@
-﻿namespace oop_session01
+﻿using System.Security.Cryptography;
+using System.Threading.Channels;
+
+namespace oop_session01
 {
     internal class Program
     {
@@ -63,6 +66,21 @@
              *    
              *    
              */
+            #endregion
+
+            #region Question03
+            // Create one DeliveryAddress value, copy it into a second variable, modify the copy,
+            // and print both values to prove that the original did not change.
+
+            DeliveryAddress deliveryAddress1 = new DeliveryAddress("Cairo", "26 July Street" , 15);
+            DeliveryAddress deliveryAddress2 = deliveryAddress1;
+            deliveryAddress2.City = "Mansoura";
+            deliveryAddress2.Street = "ElGomhoreya Street";
+            deliveryAddress2.BuildingNumber = 40;
+
+            Console.WriteLine(deliveryAddress1.GetFullAddress()); ;
+            Console.WriteLine(deliveryAddress2.GetFullAddress()); ;
+            
             #endregion
         }
     }
