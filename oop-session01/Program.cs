@@ -39,6 +39,31 @@
 
 
             #endregion
+
+            #region Question02
+            /*
+             * public struct Shipment
+             *    {
+             *      public string
+             *      Description; public
+             *      double weight ; public 
+             *      decimal DeliveryFee;
+             *    }
+             *    
+             *    a) Identify at least three problems with this design from an encapsulation perspective.
+             *    1. All Fields are public
+             *    2. there is no validations like weight can be set to negative or zero values
+             *    3. there is no usage for methods or properties to manage how to set and get values 
+             *    
+             *    
+             *    
+             *    b) How can private fields and public properties improve this design?
+             *    private fields hide data from outside code and public properties gives a controlled access
+             *    to it by using set with validations and using get to get its values
+             *    
+             *    
+             */
+            #endregion
         }
     }
 }
