@@ -21,7 +21,7 @@ namespace oop_session01
 
         public string GetFullAddress()
         {
-            return $"City: {City}\nStreet: {Street}\nBuilding No.: {BuildingNumber}\n";
+            return $"{BuildingNumber}, {Street}, {City}";
         }
     }
 }
